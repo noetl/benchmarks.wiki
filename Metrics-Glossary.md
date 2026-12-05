@@ -106,3 +106,27 @@ Use `build_clean_s` or `build_incremental_s` for the build itself.
 | `concurrent_query_latency_p99_ms` | ms | Query latency in milliseconds at the concurrency given in notes. 99th percentile. |
 
 A scaling curve is several `concurrent_query_*` rows, each with its own `concurrency=<n>` note. One row does not hold a list of concurrencies in `value`.
+
+## Added 2026-12-05 for the MS-A2 runs
+
+| Metric | Unit | What it is |
+| --- | --- | --- |
+| `bench_wall_s` | s | Wall-clock seconds of a bench command from /usr/bin/time -v, including cargo overhead. |
+| `cpu_user_s` | s | User CPU seconds from /usr/bin/time -v. System time was not reported. |
+| `criterion_time_mean_s` | s | Criterion mean time, copied in seconds. |
+| `criterion_time_mean_ms` | ms | Criterion mean time, copied in milliseconds. |
+| `criterion_time_mean_us` | us | Criterion mean time, copied in microseconds. |
+| `criterion_time_mean_ns` | ns | Criterion mean time, copied in nanoseconds. |
+| `criterion_thrpt_kelem` | Kelem/s | Criterion throughput, copied in thousands of elements per second. |
+| `criterion_thrpt_melem` | Melem/s | Criterion throughput, copied in millions of elements per second. |
+| `criterion_thrpt_mib` | MiB/s | Criterion throughput, copied in MiB per second. |
+| `bench_element_count` | count | Element count the ehgraph harness reported. |
+| `insert_throughput_p50_eps` | eps | Load or insert throughput, 50th percentile, elements per second. |
+| `insert_throughput_p95_eps` | eps | Load or insert throughput, 95th percentile, elements per second. |
+| `write_latency_p50_ms` | ms | Small write latency, 50th percentile. |
+| `write_latency_p95_ms` | ms | Small write latency, 95th percentile. |
+| `session_open_p50_ms` | ms | Session open latency, 50th percentile. |
+| `session_open_p95_ms` | ms | Session open latency, 95th percentile. |
+| `replay_latency_p50_ms` | ms | Replay or open latency, 50th percentile, milliseconds as printed. |
+| `replay_latency_p95_ms` | ms | Replay or open latency, 95th percentile, milliseconds as printed. |
+| `resident_graph_b_per_element` | B/element | Harness bytes-per-element figure. On ehgraph this is the harness estimate, not process RSS. |

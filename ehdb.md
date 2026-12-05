@@ -6,7 +6,15 @@ EHDB, also called HDB. Arrow-native distributed database and catalog platform.
 - Results folder: <https://github.com/noetl/benchmarks/tree/main/components/ehdb>
 - Rows go in `components/ehdb/<version>/results.csv`. The `component` column is `ehdb`. HDB is the alias, not the directory name.
 
-No result rows are recorded yet. A version directory is added with the first measured row. Release tags use the `v<major>.<minor>.<patch>` form; `v0.15.1` was a tag on 2026-12-04.
+Release tags use the `v<major>.<minor>.<patch>` form. Commit `d9a22561383a24c8ae8648c33a0794d5de40f439` is not one of them (`v0.16.0` and `v0.15.1` point at other commits), so the first measurement is [`unreleased-d9a22561383a`](https://github.com/noetl/benchmarks/blob/main/components/ehdb/unreleased-d9a22561383a/results.csv).
+
+## 2026-12-04 on MS-A2
+
+190 rows, recorded 2026-12-04, toolchain 1.99.0. `machine_name` is `ms-a2` (host `kadyapam-MS-A2`), `machine_arch` `amd64`, `machine_cpu` `AMD Ryzen 9 9955HX 16-Core Processor`, `machine_cores` 32 (lscpu `CPU(s)`: 16 cores, 2 threads), `machine_ram_gb` `64.950525952` (`MemTotal` 63428248 kB times 1024, divided by 1000000000).
+
+`cargo bench --workspace --no-run` is `cargo_bench_compile_s` **24.21** seconds. The file also has 9 `bench_wall_s` rows, 10 `rss_peak_bytes` rows, and 10 `cpu_user_s` rows. Criterion output is 102 `time_mean` rows (76 in ms, 23 in us, 2 in s, 1 in ns) and 58 throughput rows (30 `Kelem/s`, 26 `Melem/s`, 2 `MiB/s`). Values are copied as printed.
+
+15 rows, the `local_store` and `reference_models` commands, carry the source CAUTION: they overlapped unrelated load from two `bdrop.py` jobs using about 27 cores. Treat those rows as contaminated. Details are in [`NOTES.md`](https://github.com/noetl/benchmarks/blob/main/components/ehdb/unreleased-d9a22561383a/NOTES.md).
 
 ## What is tracked
 

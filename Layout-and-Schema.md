@@ -12,7 +12,7 @@ docs/                                          org inventory and bench survey
 
 `<component>` is the GitHub repository name (`ehdb`, not `HDB`). A version directory is created with the first measured row. An empty component directory means nothing has been recorded yet.
 
-CI timing stays in [`ci/`](https://github.com/noetl/benchmarks/tree/cursor/benchmarks-layout-fc9e/ci). A workflow duration is not a `build_clean_s` row unless someone measured that metric and filled the machine columns from a machine they can describe.
+CI timing stays in [`ci/`](https://github.com/noetl/benchmarks/tree/main/ci). A workflow duration is not a `build_clean_s` row unless someone measured that metric and filled the machine columns from a machine they can describe.
 
 ## Versions
 
@@ -24,18 +24,18 @@ CI timing stays in [`ci/`](https://github.com/noetl/benchmarks/tree/cursor/bench
 
 ## Result row
 
-Canonical header ([`schema/result.csv`](https://github.com/noetl/benchmarks/blob/cursor/benchmarks-layout-fc9e/schema/result.csv)):
+Canonical header ([`schema/result.csv`](https://github.com/noetl/benchmarks/blob/main/schema/result.csv)):
 
 ```text
 recorded_at,component,version,commit_sha,machine_name,machine_arch,machine_cpu,machine_cores,machine_ram_gb,command,metric,value,unit,run_url,notes
 ```
 
-JSON Schema, with `machine` as one object: [`schema/result.schema.json`](https://github.com/noetl/benchmarks/blob/cursor/benchmarks-layout-fc9e/schema/result.schema.json). Field notes: [`schema/README.md`](https://github.com/noetl/benchmarks/blob/cursor/benchmarks-layout-fc9e/schema/README.md).
+JSON Schema, with `machine` as one object: [`schema/result.schema.json`](https://github.com/noetl/benchmarks/blob/main/schema/result.schema.json). Field notes: [`schema/README.md`](https://github.com/noetl/benchmarks/blob/main/schema/README.md).
 
 | Column | Required | Meaning |
 | --- | --- | --- |
 | `recorded_at` | yes | Date of the measurement, `YYYY-MM-DD`. |
-| `component` | yes | A name in [`schema/components.csv`](https://github.com/noetl/benchmarks/blob/cursor/benchmarks-layout-fc9e/schema/components.csv). |
+| `component` | yes | A name in [`schema/components.csv`](https://github.com/noetl/benchmarks/blob/main/schema/components.csv). |
 | `version` | yes | Release tag, or `unreleased-` plus 12 hex digits. |
 | `commit_sha` | yes | Full 40-character lowercase SHA that was built and measured. |
 | `machine_name` | yes | Short lowercase label. `ms-a2` is the amd64 MS-A2 AMD box. `mac-studio` is the arm64 Mac Studio. |
@@ -56,4 +56,4 @@ No IP addresses, private DNS names, serial numbers, or secrets. In `command`, wr
 
 ## CI files
 
-`ci/ci_runs.csv` and `ci/ci_jobs.csv` keep the column names from the 2026-12-01 export. Run duration is `updated_at - run_started_at` in whole seconds. Job duration is `completed_at - started_at`. The schema and the sampling rule are in [`ci/README.md`](https://github.com/noetl/benchmarks/blob/cursor/benchmarks-layout-fc9e/ci/README.md). Caveats are in [`ci/NOTES.md`](https://github.com/noetl/benchmarks/blob/cursor/benchmarks-layout-fc9e/ci/NOTES.md) and on the [baseline page](CI-Baseline-2026-12-01).
+`ci/ci_runs.csv` and `ci/ci_jobs.csv` keep the column names from the 2026-12-01 export. Run duration is `updated_at - run_started_at` in whole seconds. Job duration is `completed_at - started_at`. The schema and the sampling rule are in [`ci/README.md`](https://github.com/noetl/benchmarks/blob/main/ci/README.md). Caveats are in [`ci/NOTES.md`](https://github.com/noetl/benchmarks/blob/main/ci/NOTES.md) and on the [baseline page](CI-Baseline-2026-12-01).

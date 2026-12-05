@@ -9,11 +9,11 @@ Results are append-only. Do not edit or delete an existing row. A correction is 
 ## Links
 
 - Repository: <https://github.com/noetl/benchmarks>
-- README (setup branch, pull request [1](https://github.com/noetl/benchmarks/pull/1)): <https://github.com/noetl/benchmarks/blob/cursor/benchmarks-layout-fc9e/README.md>
+- README on `main`: <https://github.com/noetl/benchmarks/blob/main/README.md>
 - Documentation site: <https://noetl.dev>
 - Documentation repository: <https://github.com/noetl/docs>
 
-Folder links elsewhere in this wiki point at branch `cursor/benchmarks-layout-fc9e` until that pull request is merged. After merge, the same paths are on `main`.
+Folder links elsewhere in this wiki point at `main`. Pull request [1](https://github.com/noetl/benchmarks/pull/1) merged on 2026-12-05.
 
 ## Pages
 

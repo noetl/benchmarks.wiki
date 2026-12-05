@@ -2,6 +2,10 @@
 
 Add a dated section at the top. Do not rewrite an earlier section.
 
+## 2026-12-05
+
+Pull request [1](https://github.com/noetl/benchmarks/pull/1) merged to `main`. File links on the other wiki pages now point at `main` instead of `cursor/benchmarks-layout-fc9e`. The 2026-12-04 section below is unchanged. No result numbers were added.
+
 ## 2026-12-04
 
 Initial wiki, written against pull request [1](https://github.com/noetl/benchmarks/pull/1) on branch `cursor/benchmarks-layout-fc9e`.

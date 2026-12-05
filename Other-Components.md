@@ -4,19 +4,19 @@ Tracked components that share this page. Each folder is empty of result rows. Th
 
 | Component | Folder | Runs | Failures | Fail rate | Median s (excl.) | Max s (excl.) | Caveat rows |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| [noetl](https://github.com/noetl/noetl) | [components/noetl](https://github.com/noetl/benchmarks/tree/cursor/benchmarks-layout-fc9e/components/noetl) | 143 | 18 | 12.59% | 38 | 21261306 | 41 |
-| [gui](https://github.com/noetl/gui) | [components/gui](https://github.com/noetl/benchmarks/tree/cursor/benchmarks-layout-fc9e/components/gui) | 68 | 0 | 0.00% | 78 | 3630 | 13 |
-| [signal-mesh](https://github.com/noetl/signal-mesh) | [components/signal-mesh](https://github.com/noetl/benchmarks/tree/cursor/benchmarks-layout-fc9e/components/signal-mesh) | 20 | 0 | 0.00% | 28.5 | 63 | 0 |
-| [doctor](https://github.com/noetl/doctor) | [components/doctor](https://github.com/noetl/benchmarks/tree/cursor/benchmarks-layout-fc9e/components/doctor) | 12 | 2 | 16.67% | 56.5 | 1222 | 0 |
-| [travel](https://github.com/noetl/travel) | [components/travel](https://github.com/noetl/benchmarks/tree/cursor/benchmarks-layout-fc9e/components/travel) | 51 | 5 | 9.80% | 51 | 370 | 0 |
-| [e2e](https://github.com/noetl/e2e) | [components/e2e](https://github.com/noetl/benchmarks/tree/cursor/benchmarks-layout-fc9e/components/e2e) | 13 | 1 | 7.69% | 29 | 58 | 0 |
-| [noetl.ai](https://github.com/noetl/noetl.ai) | [components/noetl.ai](https://github.com/noetl/benchmarks/tree/cursor/benchmarks-layout-fc9e/components/noetl.ai) | 20 | 0 | 0.00% | 11 | 8390 | 0 |
-| [quantum](https://github.com/noetl/quantum) | [components/quantum](https://github.com/noetl/benchmarks/tree/cursor/benchmarks-layout-fc9e/components/quantum) | 20 | 2 | 10.00% | 69 | 73 | 0 |
-| [ops](https://github.com/noetl/ops) | [components/ops](https://github.com/noetl/benchmarks/tree/cursor/benchmarks-layout-fc9e/components/ops) | 26 | 0 | 0.00% | 16 | 30 | 6 |
-| [apt](https://github.com/noetl/apt) | [components/apt](https://github.com/noetl/benchmarks/tree/cursor/benchmarks-layout-fc9e/components/apt) | 40 | 1 | 2.50% | 200 | 899 | 0 |
-| [homebrew-tap](https://github.com/noetl/homebrew-tap) | [components/homebrew-tap](https://github.com/noetl/benchmarks/tree/cursor/benchmarks-layout-fc9e/components/homebrew-tap) | 0 |  |  |  |  |  |
-| [docs](https://github.com/noetl/docs) | [components/docs](https://github.com/noetl/benchmarks/tree/cursor/benchmarks-layout-fc9e/components/docs) | 66 | 10 | 15.15% | 17 | 125 | 6 |
-| [book](https://github.com/noetl/book) | [components/book](https://github.com/noetl/benchmarks/tree/cursor/benchmarks-layout-fc9e/components/book) | 28 | 4 | 14.29% | 20.5 | 1112 | 0 |
+| [noetl](https://github.com/noetl/noetl) | [components/noetl](https://github.com/noetl/benchmarks/tree/main/components/noetl) | 143 | 18 | 12.59% | 38 | 21261306 | 41 |
+| [gui](https://github.com/noetl/gui) | [components/gui](https://github.com/noetl/benchmarks/tree/main/components/gui) | 68 | 0 | 0.00% | 78 | 3630 | 13 |
+| [signal-mesh](https://github.com/noetl/signal-mesh) | [components/signal-mesh](https://github.com/noetl/benchmarks/tree/main/components/signal-mesh) | 20 | 0 | 0.00% | 28.5 | 63 | 0 |
+| [doctor](https://github.com/noetl/doctor) | [components/doctor](https://github.com/noetl/benchmarks/tree/main/components/doctor) | 12 | 2 | 16.67% | 56.5 | 1222 | 0 |
+| [travel](https://github.com/noetl/travel) | [components/travel](https://github.com/noetl/benchmarks/tree/main/components/travel) | 51 | 5 | 9.80% | 51 | 370 | 0 |
+| [e2e](https://github.com/noetl/e2e) | [components/e2e](https://github.com/noetl/benchmarks/tree/main/components/e2e) | 13 | 1 | 7.69% | 29 | 58 | 0 |
+| [noetl.ai](https://github.com/noetl/noetl.ai) | [components/noetl.ai](https://github.com/noetl/benchmarks/tree/main/components/noetl.ai) | 20 | 0 | 0.00% | 11 | 8390 | 0 |
+| [quantum](https://github.com/noetl/quantum) | [components/quantum](https://github.com/noetl/benchmarks/tree/main/components/quantum) | 20 | 2 | 10.00% | 69 | 73 | 0 |
+| [ops](https://github.com/noetl/ops) | [components/ops](https://github.com/noetl/benchmarks/tree/main/components/ops) | 26 | 0 | 0.00% | 16 | 30 | 6 |
+| [apt](https://github.com/noetl/apt) | [components/apt](https://github.com/noetl/benchmarks/tree/main/components/apt) | 40 | 1 | 2.50% | 200 | 899 | 0 |
+| [homebrew-tap](https://github.com/noetl/homebrew-tap) | [components/homebrew-tap](https://github.com/noetl/benchmarks/tree/main/components/homebrew-tap) | 0 |  |  |  |  |  |
+| [docs](https://github.com/noetl/docs) | [components/docs](https://github.com/noetl/benchmarks/tree/main/components/docs) | 66 | 10 | 15.15% | 17 | 125 | 6 |
+| [book](https://github.com/noetl/book) | [components/book](https://github.com/noetl/benchmarks/tree/main/components/book) | 28 | 4 | 14.29% | 20.5 | 1112 | 0 |
 
 `homebrew-tap` has no rows in `ci_runs.csv`. NOTES records the repository as having no Actions workflows in this snapshot. `ci_jobs.csv` contains 3 jobs named `update-homebrew-tap`, all on `cli`.
 
@@ -26,7 +26,7 @@ Tracked components that share this page. Each folder is empty of result rows. Th
 
 ## What the bench survey found
 
-The [bench survey](https://github.com/noetl/benchmarks/blob/cursor/benchmarks-layout-fc9e/docs/bench-survey.md) of 2026-12-01, for these repos:
+The [bench survey](https://github.com/noetl/benchmarks/blob/main/docs/bench-survey.md) of 2026-12-01, for these repos:
 
 - `noetl`: Python package, no Cargo benches, no bench job in the workflows it listed.
 - `gui`: Vite/TypeScript. CI validates and containerizes. No perf harness in the root listing.
@@ -39,4 +39,4 @@ The [bench survey](https://github.com/noetl/benchmarks/blob/cursor/benchmarks-la
 - `ops`, `apt`, `homebrew-tap`: packaging and infra. Not runtime benches.
 - `docs`, `book`: documentation. `docs` is the site on <https://noetl.dev>.
 
-The [inventory](https://github.com/noetl/benchmarks/blob/cursor/benchmarks-layout-fc9e/docs/inventory.md) lists the rest of the GitHub organization, including legacy repositories that do not have a directory under `components/`.
+The [inventory](https://github.com/noetl/benchmarks/blob/main/docs/inventory.md) lists the rest of the GitHub organization, including legacy repositories that do not have a directory under `components/`.

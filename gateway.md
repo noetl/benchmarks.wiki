@@ -3,14 +3,14 @@
 NoETL gateway.
 
 - Repository: <https://github.com/noetl/gateway>
-- Results folder: <https://github.com/noetl/benchmarks/tree/cursor/benchmarks-layout-fc9e/components/gateway>
+- Results folder: <https://github.com/noetl/benchmarks/tree/main/components/gateway>
 - Rows go in `components/gateway/<version>/results.csv`.
 
 No result rows are recorded yet.
 
 ## What is tracked
 
-Build, test, and image metrics from the [glossary](Metrics-Glossary), when measured. The [bench survey](https://github.com/noetl/benchmarks/blob/cursor/benchmarks-layout-fc9e/docs/bench-survey.md) of 2026-12-01 found no benches and no perf docs in the tree it walked. CI there is `cargo build`, `cargo test`, and `cargo clippy`.
+Build, test, and image metrics from the [glossary](Metrics-Glossary), when measured. The [bench survey](https://github.com/noetl/benchmarks/blob/main/docs/bench-survey.md) of 2026-12-01 found no benches and no perf docs in the tree it walked. CI there is `cargo build`, `cargo test`, and `cargo clippy`.
 
 ## CI snapshot
 

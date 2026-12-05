@@ -10,7 +10,7 @@ The same idea applies to prose snapshots (`docs/inventory.md`, `docs/bench-surve
 
 1. Measure. Keep the tool output long enough to copy the value, the command, and the commit SHA.
 2. Set `version` to the release tag when the commit is tagged (`v0.15.1`). Set it to `unreleased-` plus the first 12 lowercase hex digits of `commit_sha` when it is not. See [Layout and schema](Layout-and-Schema).
-3. Append one row per metric to `components/<component>/<version>/results.csv`. If the file does not exist, start with the header in [`schema/result.csv`](https://github.com/noetl/benchmarks/blob/cursor/benchmarks-layout-fc9e/schema/result.csv), then the data rows. Do not add a header-only file.
+3. Append one row per metric to `components/<component>/<version>/results.csv`. If the file does not exist, start with the header in [`schema/result.csv`](https://github.com/noetl/benchmarks/blob/main/schema/result.csv), then the data rows. Do not add a header-only file.
 4. Use a metric name from [Metrics glossary](Metrics-Glossary) and the unit listed there. Architecture is `machine_arch`, not a suffix on the metric.
 5. `recorded_at` is the date you measured. `commit_sha` is the full 40-character lowercase SHA. `command` is the command you ran.
 6. Read the machine columns from that machine: `machine_name` (`ms-a2` or `mac-studio`, or another short lowercase label you will reuse), `machine_arch` (`amd64` or `arm64`), `machine_cpu`, `machine_cores`, and `machine_ram_gb`.
@@ -30,6 +30,6 @@ If you cannot remeasure and you do not have the original number, do not invent a
 
 ## A later CI snapshot
 
-Append rows to [`ci/ci_runs.csv`](https://github.com/noetl/benchmarks/blob/cursor/benchmarks-layout-fc9e/ci/ci_runs.csv) and [`ci/ci_jobs.csv`](https://github.com/noetl/benchmarks/blob/cursor/benchmarks-layout-fc9e/ci/ci_jobs.csv) with a new `recorded_at`. Do not change a cell because a duration looks too large. Add a dated section to `ci/NOTES.md` if the new snapshot has a new caveat, and add a section to [CI baseline 2026-12-01](CI-Baseline-2026-12-01) or a new baseline page rather than rewriting the 2026-12-01 table.
+Append rows to [`ci/ci_runs.csv`](https://github.com/noetl/benchmarks/blob/main/ci/ci_runs.csv) and [`ci/ci_jobs.csv`](https://github.com/noetl/benchmarks/blob/main/ci/ci_jobs.csv) with a new `recorded_at`. Do not change a cell because a duration looks too large. Add a dated section to `ci/NOTES.md` if the new snapshot has a new caveat, and add a section to [CI baseline 2026-12-01](CI-Baseline-2026-12-01) or a new baseline page rather than rewriting the 2026-12-01 table.
 
-The repository rules, with the same meaning, are in [`CONTRIBUTING.md`](https://github.com/noetl/benchmarks/blob/cursor/benchmarks-layout-fc9e/CONTRIBUTING.md).
+The repository rules, with the same meaning, are in [`CONTRIBUTING.md`](https://github.com/noetl/benchmarks/blob/main/CONTRIBUTING.md).

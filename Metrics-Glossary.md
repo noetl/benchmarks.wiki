@@ -2,7 +2,7 @@
 
 A metric name is lowercase `snake_case`. The same name means the same quantity on every component. The name does not include the version, the machine, or the architecture. Those are separate columns. See [Layout and schema](Layout-and-Schema).
 
-The catalog in git is [`schema/metrics.csv`](https://github.com/noetl/benchmarks/blob/cursor/benchmarks-layout-fc9e/schema/metrics.csv). The longer naming note is [`schema/metrics.md`](https://github.com/noetl/benchmarks/blob/cursor/benchmarks-layout-fc9e/schema/metrics.md). The validator rejects a row whose metric is not in the catalog or whose unit does not match. This page lists the same 37 names. Adding a name is a pull request that updates the catalog and this page together; do not invent a number so a name has a value.
+The catalog in git is [`schema/metrics.csv`](https://github.com/noetl/benchmarks/blob/main/schema/metrics.csv). The longer naming note is [`schema/metrics.md`](https://github.com/noetl/benchmarks/blob/main/schema/metrics.md). The validator rejects a row whose metric is not in the catalog or whose unit does not match. This page lists the same 37 names. Adding a name is a pull request that updates the catalog and this page together; do not invent a number so a name has a value.
 
 ## Units
 
@@ -81,7 +81,7 @@ Use `build_clean_s` or `build_incremental_s` for the build itself.
 
 ## HDB, HGraph, and catalog
 
-`ehdb` is also called HDB. `ehgraph` is also called HGraph. Ingest and insert are split so an event-log append is not graphed as a graph-element load. Query, traversal, and catalog lookup are split the same way. Which of these already have a harness, and which are still gaps, is in the [bench survey](https://github.com/noetl/benchmarks/blob/cursor/benchmarks-layout-fc9e/docs/bench-survey.md). That survey is not a result table.
+`ehdb` is also called HDB. `ehgraph` is also called HGraph. Ingest and insert are split so an event-log append is not graphed as a graph-element load. Query, traversal, and catalog lookup are split the same way. Which of these already have a harness, and which are still gaps, is in the [bench survey](https://github.com/noetl/benchmarks/blob/main/docs/bench-survey.md). That survey is not a result table.
 
 | Metric | Unit | What it is |
 | --- | --- | --- |

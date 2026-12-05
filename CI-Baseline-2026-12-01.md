@@ -1,8 +1,8 @@
 # CI baseline 2026-12-01
 
-Per-repository median duration, maximum duration, and fail rate for the first Actions snapshot. Every figure below was computed from [`ci/ci_runs.csv`](https://github.com/noetl/benchmarks/blob/cursor/benchmarks-layout-fc9e/ci/ci_runs.csv). There are 955 data rows. Every row has `recorded_at` `2026-12-01`. These are workflow-run records, not `build_clean_s` or bench results.
+Per-repository median duration, maximum duration, and fail rate for the first Actions snapshot. Every figure below was computed from [`ci/ci_runs.csv`](https://github.com/noetl/benchmarks/blob/main/ci/ci_runs.csv). There are 955 data rows. Every row has `recorded_at` `2026-12-01`. These are workflow-run records, not `build_clean_s` or bench results.
 
-Source notes: [`ci/README.md`](https://github.com/noetl/benchmarks/blob/cursor/benchmarks-layout-fc9e/ci/README.md) and [`ci/NOTES.md`](https://github.com/noetl/benchmarks/blob/cursor/benchmarks-layout-fc9e/ci/NOTES.md). The snapshot stored at most 20 completed runs per workflow, so a busy workflow is a recent window, not a full history. Repositories with no workflows are absent here; they are listed in NOTES. Among tracked components, `homebrew-tap` is the one with no rows.
+Source notes: [`ci/README.md`](https://github.com/noetl/benchmarks/blob/main/ci/README.md) and [`ci/NOTES.md`](https://github.com/noetl/benchmarks/blob/main/ci/NOTES.md). The snapshot stored at most 20 completed runs per workflow, so a busy workflow is a recent window, not a full history. Repositories with no workflows are absent here; they are listed in NOTES. Among tracked components, `homebrew-tap` is the one with no rows.
 
 ## How the numbers were computed
 
@@ -62,4 +62,4 @@ Three skipped jobs in `ci/ci_jobs.csv` have `duration_seconds` `-1` (`completed_
 | worker | 61 | 6 | 9.84% | 0 | 0 | 283 | 4239 | 0 | 283 | 4239 |
 | **all** | **955** | **66** | **6.91%** | **19** | **18** | **65** | **24057214** | **69** | **58** | **21261306** |
 
-Where the caveat column is 0, the two median columns match and the two max columns match. `ai-meta` is in this file and is not one of the component directories; the [inventory](https://github.com/noetl/benchmarks/blob/cursor/benchmarks-layout-fc9e/docs/inventory.md) classifies it as packaging/infra.
+Where the caveat column is 0, the two median columns match and the two max columns match. `ai-meta` is in this file and is not one of the component directories; the [inventory](https://github.com/noetl/benchmarks/blob/main/docs/inventory.md) classifies it as packaging/infra.
